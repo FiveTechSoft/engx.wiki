@@ -1,0 +1,1 @@
+Watts (power) = volts * amperes  
