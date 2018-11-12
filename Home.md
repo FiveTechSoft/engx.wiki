@@ -9,3 +9,5 @@ original 1,2 kw and 230 ampers pico, 12 kgs
 controller 48 volts
 
 Search google for: electric engine pancake 10kw
+
+https://youtu.be/JZ_36sDKc0w
